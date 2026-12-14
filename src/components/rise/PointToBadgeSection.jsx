@@ -135,8 +135,8 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
                 How to earn Bronze, Silver & Gold digital badges
               </h3>
               <p className="text-base text-slate-700">
-                Select a badge tier below to check the exact point thresholds and activity types
-                required on <strong>rise.mmu.ac.uk</strong>:
+                Choose a badge below to discover how to earn it, including the points and
+                activities required.
               </p>
 
               {/* Accessible Tier Selector Tabs */}
