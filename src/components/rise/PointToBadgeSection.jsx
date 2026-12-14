@@ -178,7 +178,7 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
               >
                 <div className="flex items-center justify-between flex-wrap gap-2">
                   <span className="text-base font-bold text-[#1A1C1E]">
-                    {activeTier.tier} Badge Requirement ({activeTier.points} Rise Points)
+                    How to Earn a {activeTier.tier} Badge
                   </span>
                   <span
                     className={`text-xs font-bold px-2.5 py-0.5 rounded-full ${activeTier.pillClass}`}

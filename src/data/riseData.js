@@ -230,8 +230,8 @@ export const BADGE_TIERS = [
   {
     tier: "Gold",
     points: 300,
-    requirement: "Earn 300 Rise points within a theme, including at least 100 points from applied knowledge (projects, placements, internships, volunteering).",
-    highlight: "Also unlocks eligibility for official Rise Co-Curricular Credit on your university transcript.",
+    requirement: "Earn 300 RISE points within one theme, including at least 100 points from practical experiences such as projects, placements, internships or volunteering.",
+    highlight: "Reaching 300 points also makes you eligible to work towards official Co-Curricular Credit on your university transcript through a reflective assessment.",
     accentColor: "#CA8A04",
     bgClass: "bg-yellow-50 border-yellow-400 text-slate-950",
     pillClass: "bg-[#FEF08A] text-[#854D0E]",
