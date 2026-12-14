@@ -4,7 +4,6 @@ import HeroSection from "@/components/rise/HeroSection";
 import DiscoverySection from "@/components/rise/DiscoverySection";
 import PointToBadgeSection from "@/components/rise/PointToBadgeSection";
 import SpectrumThemesGrid from "@/components/rise/SpectrumThemesGrid";
-import FacultyPathwaysSection from "@/components/rise/FacultyPathwaysSection";
 import PlatformHubSection from "@/components/rise/PlatformHubSection";
 import FooterSection from "@/components/rise/FooterSection";
 import CommandSearchModal from "@/components/rise/CommandSearchModal";
@@ -27,7 +26,7 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
-    const sectionIds = ["top", "how-it-works", "discovery", "themes", "faculties", "platform"];
+    const sectionIds = ["top", "how-it-works", "discovery", "themes", "platform"];
     const handleScroll = () => {
       const scrollPos = window.scrollY + 220;
       for (let i = sectionIds.length - 1; i >= 0; i--) {
@@ -92,7 +91,6 @@ export default function Home() {
           onTabChange={setDiscoveryTab}
         />
         <SpectrumThemesGrid onNavigateExternal={handleNavigateExternal} />
-        <FacultyPathwaysSection onNavigateExternal={handleNavigateExternal} />
         <PlatformHubSection onNavigateExternal={handleNavigateExternal} />
       </main>
 
