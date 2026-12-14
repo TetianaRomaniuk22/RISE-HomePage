@@ -137,19 +137,6 @@ export default function HeroSection({ onNavigateExternal, onSelectDiscoveryTab }
                       Group points in any theme to unlock verifiable digital badges
                     </p>
                   </div>
-                  <a
-                    href={RISE_LINKS.themesAndBadgesLearnMore}
-                    onClick={() =>
-                      onNavigateExternal(
-                        "Badges Guide",
-                        RISE_LINKS.themesAndBadgesLearnMore
-                      )
-                    }
-                    className="text-xs font-bold text-[#003B5C] hover:underline inline-flex items-center gap-1"
-                  >
-                    Badge Rules
-                    <ArrowUpRight className="w-3.5 h-3.5" />
-                  </a>
                 </div>
 
                 {/* Milestone progress visual */}

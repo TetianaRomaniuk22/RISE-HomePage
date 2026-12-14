@@ -141,9 +141,9 @@ export default function TopNav({ onOpenSearch, onNavigateExternal, activeSection
         </a>
 
         {/* Right: 4 Navigation Links + Search + Log In */}
-        <div className="flex items-center gap-2.5">
-          {/* Desktop Navigation Links aligned to the right */}
-          <div className="hidden lg:flex items-center gap-1 xl:gap-1.5 mr-2">
+        <div className="flex flex-1 items-center justify-end gap-2.5">
+          {/* Desktop Navigation Links aligned to the left, next to the logo */}
+          <div className="hidden lg:flex items-center gap-1 xl:gap-1.5 mr-auto ml-6">
             {/* Home */}
             <a
               href="#top"
