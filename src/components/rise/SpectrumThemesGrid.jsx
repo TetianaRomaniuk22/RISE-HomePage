@@ -98,7 +98,8 @@ export default function SpectrumThemesGrid({ onNavigateExternal }) {
                   <p className="text-base text-slate-700 leading-relaxed">{theme.description}</p>
 
                   {/* Skills chips */}
-                  <div className="flex flex-wrap gap-1.5 pt-1">
+                  <div className="flex flex-wrap items-center gap-1.5 pt-1">
+                    <span className="text-xs font-bold text-slate-900 mr-1">Keywords:</span>
                     {theme.skills.map((skill) => (
                       <span
                         key={skill}
