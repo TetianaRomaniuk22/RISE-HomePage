@@ -3,6 +3,13 @@ import { Compass, Award, Share2, ArrowUpRight, CheckCircle2, Sparkles } from "lu
 import { BADGE_TIERS, RISE_LINKS, SIX_THEMES } from "@/data/riseData";
 import { EStripeBar } from "./RiseWordmark";
 import BenefitsGrid from "./BenefitsGrid";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselPrevious,
+  CarouselNext,
+} from "@/components/ui/carousel";
 
 const STEPS = [
   {
@@ -54,9 +61,14 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
       className="pt-10 lg:pt-12 pb-20 lg:pb-28 bg-white border-b border-slate-200"
     >
       <div className="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-5 space-y-16">
+        <div className="px-10 sm:px-14">
+        <Carousel opts={{ loop: true }} aria-label="How RISE works and why get involved">
+        <CarouselContent>
+        <CarouselItem>
+        <div className="space-y-8">
         <h2
           id="how-it-works-heading"
-          className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight -mb-8"
+          className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight"
         >
           How RISE works in three steps
         </h2>
@@ -95,7 +107,10 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
             );
           })}
         </div>
+        </div>
+        </CarouselItem>
 
+        <CarouselItem>
         <div className="space-y-8">
           <div className="max-w-3xl space-y-4">
             <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight">
@@ -107,6 +122,12 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
             </p>
           </div>
           <BenefitsGrid />
+        </div>
+        </CarouselItem>
+        </CarouselContent>
+        <CarouselPrevious />
+        <CarouselNext />
+        </Carousel>
         </div>
 
         {/* Interactive Badge Tier Breakdown & Official Gold Badge Showcase */}
