@@ -148,7 +148,7 @@ export default function DiscoverySection({
     >
       <div className="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-5 space-y-6">
         {/* Section Header + Filter Toggle */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div className="flex flex-col items-start gap-6">
           <div className="space-y-2.5 max-w-2xl">
             <h2
               id="discovery-heading"
@@ -165,7 +165,7 @@ export default function DiscoverySection({
           <div
             role="tablist"
             aria-label="Filter courses and upcoming events"
-            className="inline-flex items-center p-1.5 rounded-xl bg-white border border-[#E5E7EB] shadow-2xs self-start lg:self-auto"
+            className="inline-flex items-center p-1.5 rounded-xl bg-white border border-[#E5E7EB] shadow-2xs self-start"
           >
             {TABS.map((tab) => {
               const isSelected = activeTab === tab.id;
