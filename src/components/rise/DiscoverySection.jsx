@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import {
+  Filter,
   Clock,
   Calendar,
   MapPin,
@@ -162,10 +163,12 @@ export default function DiscoverySection({
           </div>
 
           {/* Filter / Toggle Pills */}
+          <div className="flex items-center gap-3">
+          <Filter className="w-4 h-4 text-[#00A3E0]" aria-hidden="true" />
           <div
             role="tablist"
             aria-label="Filter courses and upcoming events"
-            className="inline-flex items-center p-1.5 rounded-xl bg-white border border-[#E5E7EB] shadow-2xs self-start"
+            className="inline-flex items-center p-1.5 rounded-xl bg-white border border-[#E5E7EB] shadow-2xs"
           >
             {TABS.map((tab) => {
               const isSelected = activeTab === tab.id;
@@ -186,6 +189,7 @@ export default function DiscoverySection({
                 </button>
               );
             })}
+          </div>
           </div>
         </div>
 

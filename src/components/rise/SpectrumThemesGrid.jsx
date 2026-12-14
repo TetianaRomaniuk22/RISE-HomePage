@@ -50,9 +50,8 @@ export default function SpectrumThemesGrid({ onNavigateExternal }) {
           role="group"
           aria-label="Filter themes by area of interest"
         >
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-600 mr-2">
-            <Filter className="w-3.5 h-3.5 text-[#00A3E0]" aria-hidden="true" />
-            Filter by Interest:
+          <span className="inline-flex items-center mr-2" aria-label="Filter themes">
+            <Filter className="w-4 h-4 text-[#00A3E0]" aria-hidden="true" />
           </span>
           {filterOptions.map((opt) => {
             const active = selectedSkillFilter === opt.value;
