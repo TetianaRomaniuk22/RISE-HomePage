@@ -132,7 +132,7 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
           <div className="p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-5">
               <h3 className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight">
-                How to Earn Bronze, Silver & Gold Digital Badges
+                How to earn Bronze, Silver & Gold digital badges
               </h3>
               <p className="text-base text-slate-700">
                 Select a badge tier below to check the exact point thresholds and activity types
