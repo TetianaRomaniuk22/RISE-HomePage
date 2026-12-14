@@ -37,14 +37,10 @@ export default function FacultyPathwaysSection({ onNavigateExternal }) {
               className="rounded-2xl border border-slate-200 bg-[#F8FAFC] hover:bg-white hover:border-[#00A3E0] p-6 sm:p-8 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between gap-6"
             >
               <div className="space-y-3">
-                <div className="flex items-center justify-between">
-                  <span className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-[#003B5C] text-white text-xs font-bold tracking-wider uppercase">
-                    <GraduationCap className="w-4 h-4 text-[#00B4FF]" aria-hidden="true" />
-                    Faculty · {faculty.shortCode}
-                  </span>
-                </div>
-
-                <h3 className="font-heading font-bold text-2xl text-[#1A1C1E]">{faculty.name}</h3>
+                <h3 className="flex items-center gap-2.5 font-heading font-bold text-2xl text-[#1A1C1E]">
+                  <GraduationCap className="w-6 h-6 text-[#00A3E0] shrink-0" aria-hidden="true" />
+                  {faculty.name}
+                </h3>
                 <p className="text-base text-slate-700 leading-relaxed">{faculty.description}</p>
               </div>
 
