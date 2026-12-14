@@ -127,7 +127,7 @@ export default function HeroSection({ onNavigateExternal, onSelectDiscoveryTab }
                   <div>
                     <h2 className="text-base font-bold text-[#1A1C1E] flex items-center gap-2">
                       <Award className="w-5 h-5 text-[#00A3E0]" aria-hidden="true" />
-                      The RISE Point-to-Badge Ladder
+                      Earn your RISE badges
                     </h2>
                     <p className="text-xs text-slate-600 mt-0.5">
                       Group points in any theme to unlock verifiable digital badges
