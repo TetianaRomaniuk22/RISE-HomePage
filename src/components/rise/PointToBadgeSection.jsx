@@ -33,7 +33,7 @@ const STEPS = [
     verb: "Excel",
     title: "Unlock Badges & Transcript Credit",
     description:
-      "Group points within our six themes to earn Bronze (75 pts), Silver (150 pts), and Gold (300 pts) digital badges for LinkedIn — and qualify for official Co-Curricular Transcript Credit.",
+      "Group points within our six themes to earn Bronze (75 pts), Silver (150 pts), and Gold (300 pts) digital badges — and qualify for official Co-Curricular Transcript Credit.",
     ctaLabel: "Open Your Rise Portfolio",
     ctaUrl: RISE_LINKS.yourPortfolio,
     icon: Share2,
