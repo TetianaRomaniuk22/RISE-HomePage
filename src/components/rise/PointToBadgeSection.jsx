@@ -54,25 +54,12 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
       className="pt-10 lg:pt-12 pb-20 lg:pb-28 bg-white border-b border-slate-200"
     >
       <div className="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-5 space-y-16">
-        {/* Section Header */}
-        <div className="max-w-3xl space-y-4">
-          <h2
-            id="how-it-works-heading"
-            className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight"
-          >
-            Why Get Involved with RISE?
-          </h2>
-          <p className="text-lg text-slate-700 leading-relaxed">
-            RISE is Manchester Met's co-curricular offer, giving every student the chance to learn
-            through experience and add value to their degree.
-          </p>
-        </div>
-
-        <BenefitsGrid />
-
-        <h3 className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight -mb-8">
+        <h2
+          id="how-it-works-heading"
+          className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight -mb-8"
+        >
           How RISE works in three steps
-        </h3>
+        </h2>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {STEPS.map((item) => {
             const Icon = item.icon;
@@ -117,6 +104,19 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
               </article>
             );
           })}
+        </div>
+
+        <div className="space-y-8">
+          <div className="max-w-3xl space-y-4">
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight">
+              Why Get Involved with RISE?
+            </h2>
+            <p className="text-lg text-slate-700 leading-relaxed">
+              RISE is Manchester Met's co-curricular offer, giving every student the chance to
+              learn through experience and add value to their degree.
+            </p>
+          </div>
+          <BenefitsGrid />
         </div>
 
         {/* Interactive Badge Tier Breakdown & Official Gold Badge Showcase */}
