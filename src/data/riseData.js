@@ -234,7 +234,7 @@ export const BADGE_TIERS = [
     highlight: "Also unlocks eligibility for official Rise Co-Curricular Credit on your university transcript.",
     accentColor: "#CA8A04",
     bgClass: "bg-yellow-50 border-yellow-400 text-slate-950",
-    pillClass: "bg-[#003B5C] text-white",
+    pillClass: "bg-[#FEF08A] text-[#854D0E]",
   },
 ];
 

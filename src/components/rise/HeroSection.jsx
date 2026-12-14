@@ -203,9 +203,7 @@ export default function HeroSection({ onNavigateExternal, onSelectDiscoveryTab }
                         <span className="text-xs font-semibold text-slate-500">pts</span>
                       </div>
                     </div>
-                    <p className="text-xs text-slate-600 mt-1.5 leading-snug font-medium">
-                      100 applied pts + Credit
-                    </p>
+
                   </div>
                 </div>
 

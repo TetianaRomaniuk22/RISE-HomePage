@@ -148,7 +148,7 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
                       onClick={() => setSelectedTierIndex(index)}
                       className={`px-3 py-2.5 rounded-xl border text-left transition-all flex items-center justify-between gap-2 ${
                         isSelected
-                          ? "bg-[#003B5C] text-white border-[#003B5C] shadow-sm"
+                          ? `${t.bgClass} border-2 shadow-sm`
                           : "bg-white text-[#1A1C1E] border-slate-300 hover:border-[#003B5C]"
                       }`}
                     >
