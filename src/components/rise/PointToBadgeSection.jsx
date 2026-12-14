@@ -61,7 +61,7 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
       className="pt-10 lg:pt-12 pb-20 lg:pb-28 bg-white border-b border-slate-200"
     >
       <div className="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-5 space-y-16">
-        <div className="px-10 sm:px-14">
+        <div className="px-14 sm:px-[4.25rem]">
         <Carousel opts={{ loop: true }} aria-label="How RISE works and why get involved">
         <CarouselContent>
         <CarouselItem>
@@ -121,8 +121,8 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
         </div>
         </CarouselItem>
         </CarouselContent>
-        <CarouselPrevious />
-        <CarouselNext />
+        <CarouselPrevious className="h-12 w-12 -left-14 sm:-left-[4.25rem] [&_svg]:h-6 [&_svg]:w-6" />
+        <CarouselNext className="h-12 w-12 -right-14 sm:-right-[4.25rem] [&_svg]:h-6 [&_svg]:w-6" />
         </Carousel>
         </div>
 
