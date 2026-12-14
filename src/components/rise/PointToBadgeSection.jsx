@@ -91,16 +91,6 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
                   <p className="text-base text-slate-700 leading-relaxed">{item.description}</p>
                 </div>
 
-                <div className="pt-6 mt-6 border-t border-slate-200/80">
-                  <a
-                    href={item.ctaUrl}
-                    onClick={() => onNavigateExternal(item.ctaLabel, item.ctaUrl)}
-                    className="inline-flex items-center gap-2 text-sm font-bold text-[#003B5C] hover:text-[#00A3E0] transition-colors group"
-                  >
-                    <span>{item.ctaLabel}</span>
-                    <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                  </a>
-                </div>
               </article>
             );
           })}
