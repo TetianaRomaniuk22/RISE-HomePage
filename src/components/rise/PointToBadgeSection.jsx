@@ -71,7 +71,7 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
         <BenefitsGrid />
 
         <h3 className="font-heading font-bold text-2xl sm:text-3xl text-[#1A1C1E] -mb-8">
-          Three simple steps
+          How RISE works in three steps
         </h3>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {STEPS.map((item) => {
