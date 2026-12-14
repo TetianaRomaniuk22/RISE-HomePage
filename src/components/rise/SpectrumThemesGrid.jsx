@@ -88,23 +88,12 @@ export default function SpectrumThemesGrid({ onNavigateExternal }) {
                 <div className={`h-2 w-full ${theme.topStripe}`} aria-hidden="true" />
 
                 <div className="p-6 sm:p-7 space-y-4">
-                  <div className="flex items-center justify-between gap-2">
+                  <h3 className="flex items-center gap-2.5 font-heading font-bold text-2xl text-[#1A1C1E] group-hover:text-[#003B5C] transition-colors">
                     <span
-                      className={`inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold ${theme.badgeBg} ${theme.badgeText}`}
-                    >
-                      <span
-                        className="w-2 h-2 rounded-full"
-                        style={{ backgroundColor: theme.colorHex }}
-                        aria-hidden="true"
-                      />
-                      Theme · Category #{theme.categoryId}
-                    </span>
-                    <span className="font-mono text-xs font-semibold text-slate-500">
-                      {theme.code}
-                    </span>
-                  </div>
-
-                  <h3 className="font-heading font-bold text-2xl text-[#1A1C1E] group-hover:text-[#003B5C] transition-colors">
+                      className="w-3 h-3 rounded-full shrink-0"
+                      style={{ backgroundColor: theme.colorHex }}
+                      aria-hidden="true"
+                    />
                     {theme.title}
                   </h3>
 
