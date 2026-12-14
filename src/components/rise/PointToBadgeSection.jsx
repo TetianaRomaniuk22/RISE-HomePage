@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Compass, Award, Share2, ArrowUpRight, CheckCircle2, Sparkles } from "lucide-react";
 import { BADGE_TIERS, RISE_LINKS, SIX_THEMES } from "@/data/riseData";
 import { EStripeBar } from "./RiseWordmark";
+import BenefitsGrid from "./BenefitsGrid";
 
 const STEPS = [
   {
@@ -9,7 +10,7 @@ const STEPS = [
     verb: "Engage",
     title: "Take Part in Activities",
     description:
-      "Choose from workshops, guest talks, self-guided study packs, industry certifications, volunteering, or internships — at your own pace with no cut-off between academic years.",
+      "Choose from workshops, guest talks, self-study packs, certifications, volunteering, or projects and placements, at your own pace.",
     ctaLabel: "Browse All Categories",
     ctaUrl: RISE_LINKS.allCategories,
     icon: Compass,
@@ -19,10 +20,10 @@ const STEPS = [
   {
     step: "02",
     verb: "Earn",
-    title: "Accumulate Rise Points",
+    title: "Earn Rise Points",
     description:
-      "Every completed Rise activity awards Rise Points automatically. You can also self-claim points for independent activities outside university such as part-time work, clubs, or volunteering.",
-    ctaLabel: "Self-Claim Independent Points",
+      "Every Rise activity you take part in earns Rise Points. You can also claim points for independent activities outside university, like volunteering, clubs and societies, or part-time work.",
+    ctaLabel: "Claim Points for Independent Activities",
     ctaUrl: RISE_LINKS.selfClaimPoints,
     icon: Award,
     accentHex: "#7C3AED",
@@ -31,9 +32,9 @@ const STEPS = [
   {
     step: "03",
     verb: "Excel",
-    title: "Unlock Badges & Transcript Credit",
+    title: "Collect Badges & Credit",
     description:
-      "Group points within our six themes to earn Bronze (75 pts), Silver (150 pts), and Gold (300 pts) digital badges — and qualify for official Co-Curricular Transcript Credit.",
+      "Group your points within our six themes to earn Bronze, Silver and Gold badges. Keep track of it all in your Rise Portfolio.",
     ctaLabel: "Open Your Rise Portfolio",
     ctaUrl: RISE_LINKS.yourPortfolio,
     icon: Share2,
@@ -55,23 +56,23 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
       <div className="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-5 space-y-16">
         {/* Section Header */}
         <div className="max-w-3xl space-y-4">
-          <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#003B5C]">
-            <span className="w-8 h-1 bg-[#00A3E0] rounded-full" aria-hidden="true" />
-            <span>The Point-to-Badge Engine</span>
-          </div>
           <h2
             id="how-it-works-heading"
             className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight"
           >
-            How RISE Works in Three Clear Steps
+            Why Get Involved with RISE?
           </h2>
           <p className="text-lg text-slate-700 leading-relaxed">
-            Whether you have one spare hour for a self-study pack or want to complete a summer
-            internship, every experience builds your personalised portfolio.
+            RISE is Manchester Met's co-curricular offer, giving every student the chance to learn
+            through experience and add value to their degree.
           </p>
         </div>
 
-        {/* 3 Step Cards with E-Stripe Geometry */}
+        <BenefitsGrid />
+
+        <h3 className="font-heading font-bold text-2xl sm:text-3xl text-[#1A1C1E] -mb-8">
+          Three simple steps
+        </h3>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {STEPS.map((item) => {
             const Icon = item.icon;

@@ -34,14 +34,12 @@ export default function SpectrumThemesGrid({ onNavigateExternal }) {
         {/* Header + Filter Controls */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div className="max-w-3xl space-y-3">
-            <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#003B5C]">
-              <span className="w-8 h-1 bg-[#00A3E0] rounded-full" aria-hidden="true" />
-              <span>The Spectrum Grid · 6 Core Themes</span>
-            </div>
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight">
+              Explore the Six RISE Themes
+            </h2>
             <p className="text-lg text-slate-700">
-              Every RISE activity is organised into six core themes. Pick any theme below to browse
-              its self-study courses, live events, or upcoming calendar on{" "}
-              <strong>rise.mmu.ac.uk</strong>.
+              Every RISE activity belongs to one of six themes. Pick a theme to browse its courses
+              and events.
             </p>
           </div>
         </div>
