@@ -146,16 +146,16 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
                       type="button"
                       aria-selected={isSelected}
                       onClick={() => setSelectedTierIndex(index)}
-                      className={`p-3.5 rounded-xl border text-left transition-all ${
+                      className={`px-3 py-2.5 rounded-xl border text-left transition-all flex items-center justify-between gap-2 ${
                         isSelected
                           ? "bg-[#003B5C] text-white border-[#003B5C] shadow-sm"
                           : "bg-white text-[#1A1C1E] border-slate-300 hover:border-[#003B5C]"
                       }`}
                     >
-                      <span className="block text-xs font-bold uppercase tracking-wider opacity-85">
-                        {t.tier} Badge
+                      <span className="text-xs font-bold uppercase tracking-wider opacity-85">
+                        {t.tier}
                       </span>
-                      <span className="text-xl sm:text-2xl font-heading font-extrabold">
+                      <span className="text-lg font-heading font-extrabold whitespace-nowrap">
                         {t.points} pts
                       </span>
                     </button>
@@ -218,7 +218,6 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
                   Official RISE Digital Badges
                 </span>
-                <span className="text-xs font-semibold text-[#0369A1]">Shareable on LinkedIn</span>
               </div>
               <div className="grid grid-cols-2 gap-4">
                 {SIX_THEMES.map((theme) => (

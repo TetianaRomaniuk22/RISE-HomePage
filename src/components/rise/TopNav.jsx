@@ -348,9 +348,9 @@ export default function TopNav({ onOpenSearch, onNavigateExternal, activeSection
           <a
             href={RISE_LINKS.login}
             onClick={() => onNavigateExternal("Moodle Log In", RISE_LINKS.login)}
-            className="inline-flex items-center justify-center gap-2 h-10 w-[104px] rounded-xl bg-[#0B1E36] hover:bg-[#003B5C] text-white text-sm font-bold shadow-2xs transition-colors"
+            className="inline-flex items-center justify-center gap-2 h-10 w-[104px] rounded-xl bg-[#00A3E0] hover:bg-[#00B4FF] text-slate-950 text-sm font-bold shadow-2xs transition-colors"
           >
-            <LogIn className="w-4 h-4 text-[#00A3E0]" aria-hidden="true" />
+            <LogIn className="w-4 h-4" aria-hidden="true" />
             <span>Log In</span>
           </a>
 
