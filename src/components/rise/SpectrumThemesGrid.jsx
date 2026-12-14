@@ -28,9 +28,9 @@ export default function SpectrumThemesGrid({ onNavigateExternal }) {
     <section
       id="themes"
       aria-label="Choose a Theme to Start Earning Points"
-      className="pt-10 lg:pt-12 pb-20 lg:pb-28 bg-[#F8FAFC] border-b border-slate-200"
+      className="py-10 lg:py-14 bg-[#F8FAFC] border-b border-slate-200"
     >
-      <div className="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-5 space-y-12">
+      <div className="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-5 space-y-6">
         {/* Header + Filter Controls */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div className="max-w-3xl space-y-3">
