@@ -150,10 +150,6 @@ export default function DiscoverySection({
         {/* Section Header + Filter Toggle */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div className="space-y-2.5 max-w-2xl">
-            <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#0B1E36]">
-              <span className="w-8 h-1 bg-[#00A3E0] rounded-full" aria-hidden="true" />
-              <span>Upcoming Events & Popular Courses</span>
-            </div>
             <h2
               id="discovery-heading"
               className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight"
