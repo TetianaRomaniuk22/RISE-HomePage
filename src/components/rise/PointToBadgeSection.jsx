@@ -116,10 +116,6 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
             <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight">
               Why get involved with RISE?
             </h2>
-            <p className="text-lg text-slate-700 leading-relaxed">
-              RISE is Manchester Met's co-curricular offer, giving every student the chance to
-              learn through experience and add value to their degree.
-            </p>
           </div>
           <BenefitsGrid />
         </div>
