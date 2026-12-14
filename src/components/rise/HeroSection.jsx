@@ -41,13 +41,9 @@ export default function HeroSection({ onNavigateExternal, onSelectDiscoveryTab }
             </h1>
 
             <p className="text-lg sm:text-[1.1875rem] text-slate-600 leading-relaxed w-full text-justify font-normal tracking-[-0.01em]">
-              Build skills alongside your degree through workshops, industry certifications,
-              volunteering, and placements. Earn{" "}
-              <span className="font-semibold text-[#1A1C1E]">Rise Points</span>, unlock shareable{" "}
-              <span className="font-semibold text-[#1A1C1E]">Digital Badges</span> for LinkedIn,
-              and gain{" "}
-              <span>official university transcript credit</span>
-              .
+              Build new skills, explore your interests and prepare for your future career through
+              workshops, courses, volunteering and placements. With RISE, you can learn at your own
+              pace and gain valuable experience alongside your degree.
             </p>
 
             {/* Primary & Secondary Action-Oriented CTAs */}
