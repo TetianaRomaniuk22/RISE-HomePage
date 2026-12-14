@@ -70,7 +70,7 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
 
         <BenefitsGrid />
 
-        <h3 className="font-heading font-bold text-2xl sm:text-3xl text-[#1A1C1E] -mb-8">
+        <h3 className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight -mb-8">
           How RISE works in three steps
         </h3>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -124,7 +124,7 @@ export default function PointToBadgeSection({ onNavigateExternal }) {
           <EStripeBar />
           <div className="p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-5">
-              <h3 className="font-heading font-bold text-2xl sm:text-3xl text-[#1A1C1E]">
+              <h3 className="font-heading font-bold text-3xl sm:text-4xl text-[#1A1C1E] tracking-tight">
                 How to Earn Bronze, Silver & Gold Digital Badges
               </h3>
               <p className="text-base text-slate-700">

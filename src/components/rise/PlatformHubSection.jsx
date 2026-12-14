@@ -20,7 +20,7 @@ export default function PlatformHubSection({ onNavigateExternal }) {
               <Users className="w-4 h-4" aria-hidden="true" />
               <span>Need Guidance or Have a Question?</span>
             </div>
-            <h2 id="platform-heading" className="font-heading font-bold text-2xl sm:text-3xl">
+            <h2 id="platform-heading" className="font-heading font-bold text-3xl sm:text-4xl tracking-tight">
               Connect with the RISE Team at Manchester Met
             </h2>
             <p className="text-sky-100 text-base">
