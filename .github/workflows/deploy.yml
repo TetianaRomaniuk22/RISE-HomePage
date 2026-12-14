@@ -32,7 +32,7 @@ jobs:
         run: npm ci
 
       - name: Build website
-        run: npm run build -- --base=/rise-portal-home-page/
+        run: npm run build -- --base=/RISE-HomePage/
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
