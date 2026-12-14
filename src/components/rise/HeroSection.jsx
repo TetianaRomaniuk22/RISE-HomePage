@@ -12,7 +12,7 @@ export default function HeroSection({ onNavigateExternal, onSelectDiscoveryTab }
     <section
       id="top"
       aria-labelledby="hero-heading"
-      className="relative overflow-hidden bg-gradient-to-b from-[#F8FAFC] via-white to-white pt-8 pb-10 lg:pt-12 lg:pb-12 border-b border-slate-200"
+      className="relative overflow-hidden bg-gradient-to-b from-[#F8FAFC] via-white to-white pt-12 pb-10 lg:pt-20 lg:pb-12 border-b border-slate-200"
     >
       {/* Subtle architectural grid background */}
       <div
@@ -31,7 +31,7 @@ export default function HeroSection({ onNavigateExternal, onSelectDiscoveryTab }
           <div className="lg:col-span-7 flex flex-col justify-between gap-7">
             <h1
               id="hero-heading"
-              className="font-heading font-extrabold text-[#1A1C1E] tracking-tight text-4xl sm:text-5xl lg:text-[4.25rem] leading-[1.08] lg:-mt-3"
+              className="font-heading font-extrabold text-[#1A1C1E] tracking-tight text-4xl sm:text-5xl lg:text-[4.25rem] leading-[1.08] lg:-mt-[0.4rem]"
             >
               Beyond Your Degree.{" "}
               <span className="text-[#003B5C]">
